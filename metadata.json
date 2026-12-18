@@ -1,0 +1,6 @@
+{
+  "name": "FIRE SAFETY GAME – THỬ THÁCH AN TOÀN PCCC",
+  "description": "Trò chơi giáo dục PCCC góc nhìn thứ nhất 3D: Nhận diện nguy cơ – Chủ động phòng ngừa – Ứng phó an toàn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
